@@ -61,11 +61,11 @@
 Name:		evolution-data-server
 Summary:	Evolution Data Server
 Version:	3.62.2
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
 Source0:	https://download.gnome.org/sources/evolution-data-server/%{url_ver}/%{name}-%{version}.tar.xz
-URL:		https://www.gnome.org/projects/evolution/
+URL:		https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 #Patch0:		sqlite-fix.patch
 
 BuildRequires:	bison
